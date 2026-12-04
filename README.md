@@ -2,7 +2,7 @@
 
 | **Name:Pranov Menon G.K** | | **Reg. No.:26018309** | |
 |---|---|---|---|
-| **Date:4/12/2026** | | **Batch / Section:2026-2030** | |
+| **Date:4/12/2026** | | **Batch / Section:260DJ084** | |
 
 ---
 
